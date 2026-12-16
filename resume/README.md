@@ -58,7 +58,7 @@ Led AI, privacy and content safety compliance programs across seven high-risk pr
 ### Sr. Cybersecurity/GRC Consultant
 
 **CBIZ Pivot Point Security · New York Metropolitan Area**<br>
-May 2021 – April 2024
+Selected engagement period: May 2021 – April 2022
 
 Advised SaaS, fintech, healthcare and federal clients on AWS, Azure and hybrid security. Covered ISO 27001/27701, SOC 2, PCI DSS, NIST SP 800-53 and 800-171, and FedRAMP Moderate.
 
